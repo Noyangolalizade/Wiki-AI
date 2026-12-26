@@ -5,8 +5,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <meta content="#6658e8" name="theme-color"/>
-<meta content="1.46" name="wiki-ai-version"/>
-<title>Wiki AI 1.46 - Laptop</title>
+<meta content="1.47" name="wiki-ai-version"/>
+<title>Wiki AI 1.47 - Laptop</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="anonymous"/>
 <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v27.2.2/dist/font-face.css" rel="stylesheet" type="text/css"/>
 <style>
@@ -326,7 +326,7 @@ body[data-theme="dark"] .support-social-link:hover{background:rgba(169,155,255,.
 .settings-support-box .support-social{margin-top:8px}
 
 
-/* Wiki AI 1.46 — GitHub release checker */
+/* Wiki AI 1.47 — GitHub release checker */
 .github-update-setting{display:flex;flex-direction:column;gap:8px}
 .github-update-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .github-update-status{font-size:10px;color:var(--muted);line-height:1.8}
@@ -373,7 +373,7 @@ body[data-theme="dark"] .github-update-card{background:rgba(31,35,52,.97);border
 </main></div></div>
 <div class="drawer-backdrop" id="drawerBackdrop"></div><aside aria-label="منوی گفتگوها" class="drawer" id="drawer"><div class="drawer-head"><h2>گفتگوها</h2><button class="close" id="closeDrawer">×</button></div><div class="drawer-actions"><button class="drawer-action" id="drawerNew">＋ گفت‌وگوی جدید</button><button class="drawer-action" id="drawerSettings">⚙ تنظیمات</button></div><div class="drawer-model-status hidden" id="drawerModelStatus"><div class="model-status-row"><span class="model-status-dot connected" id="drawerModelDot"></span><span>مدل متصل</span></div><div class="model-name-text" id="drawerModelName">—</div><div class="token-line"><div class="model-token-text" id="drawerModelTokens">توکن‌های باقی‌مانده: —</div><button aria-label="به‌روزرسانی توکن‌ها" class="token-refresh" id="refreshDrawerTokens" title="تازه‌سازی وضعیت مدل و برآورد توکن‌ها" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 7v5h-5"/><path d="M4.9 9a7.5 7.5 0 0 1 12.6-2L20 12M4 17v-5h5"/><path d="M19.1 15a7.5 7.5 0 0 1-12.6 2L4 12"/></svg></button></div></div><input class="search-history" id="historySearch" placeholder="جست‌وجو در گفتگوها..."/><div class="history-list" id="historyList"></div><div class="profile"><div class="avatar" id="profileAvatar">ک</div><div><div class="profile-name" id="profileName">کاربر</div><div class="profile-caption">ذخیره‌شده روی همین دستگاه</div></div></div></aside>
 <div class="modal-backdrop" id="settingsBackdrop"><section aria-label="تنظیمات" aria-modal="true" class="modal" id="settingsModal" role="dialog"><div class="modal-head"><h2>تنظیمات</h2><button class="close" id="closeSettings">×</button></div>
-<div class="setting app-version-setting"><div class="app-version-row"><span class="app-version-label">نسخهٔ برنامه</span><strong class="app-version-number" id="appVersionNumber">1.46</strong></div></div>
+<div class="setting app-version-setting"><div class="app-version-row"><span class="app-version-label">نسخهٔ برنامه</span><strong class="app-version-number" id="appVersionNumber">1.47</strong></div></div>
 <div class="setting settings-support-setting">
 <label>حمایت از پروژهٔ Wiki AI</label>
 <div class="settings-support-box">
@@ -405,8 +405,8 @@ body[data-theme="dark"] .github-update-card{background:rgba(31,35,52,.97);border
 <div class="setting github-update-setting"><label>بررسی نسخهٔ جدید</label><p>Wiki AI هنگام بازشدن برنامه، شمارهٔ نسخه را مستقیماً از فایل HTML همین دستگاه در GitHub می‌خواند؛ فایل version.json لازم نیست.</p><div class="github-update-actions"><button class="file-btn" id="checkGithubUpdate" type="button">بررسی نسخه در GitHub</button><span class="github-update-status" id="githubUpdateStatus">آخرین بررسی هنگام بازشدن برنامه انجام می‌شود.</span></div></div><div class="setting"><label>روش کار Wiki AI</label><p>در حالت مدل محلی، پاسخ را مدل زبانیِ اجراشده با llama.cpp تولید می‌کند. برای سؤال‌های دانشی، برنامه می‌تواند متن ویکی‌پدیا را هم به مدل بدهد تا پاسخ مستندتر شود. مدل کوچک ممکن است اشتباه کند؛ پاسخ‌های مهم را با منابع بررسی کن.</p></div>
 </section></div>
 <div class="toast" id="toast"></div>
-<div aria-hidden="true" aria-labelledby="githubUpdateTitle" aria-modal="true" class="github-update-overlay" id="githubUpdateOverlay" role="dialog"><section class="github-update-card"><button aria-label="بستن" class="github-update-close" id="githubUpdateClose" type="button">×</button><div class="github-update-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M5 14.5v4A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-4"/></svg></div><h2 class="github-update-title" id="githubUpdateTitle">نسخهٔ جدیدی از Wiki AI منتشر شده است!</h2><div class="github-update-versions"><span id="githubCurrentVersion">نسخهٔ فعلی</span><span>←</span><span class="new" id="githubLatestVersion">نسخهٔ جدید</span></div><p class="github-update-description">فایل نسخهٔ جدید را از GitHub دانلود کن؛ سپس در تنظیمات برنامه، بخش «به‌روزرسانی برنامه»، فایل HTML را انتخاب کن. به‌روزرسانی به‌صورت خودکار نصب نمی‌شود.</p><p class="github-update-notes" id="githubReleaseNotes" hidden></p><a class="github-update-primary" href="#" id="githubDownloadUpdate" rel="noopener" target="_blank">دانلود نسخهٔ جدید</a><a class="github-update-repo" href="https://github.com/Noyangolizade/Wiki-AI" rel="noopener" target="_blank">مشاهدهٔ مخزن GitHub</a><button class="github-update-secondary" id="githubUpdateLater" type="button">بعداً</button></section></div>
-<script>/* Wiki AI 1.46: application version is displayed in Settings. */
+<div aria-hidden="true" aria-labelledby="githubUpdateTitle" aria-modal="true" class="github-update-overlay" id="githubUpdateOverlay" role="dialog"><section class="github-update-card"><button aria-label="بستن" class="github-update-close" id="githubUpdateClose" type="button">×</button><div class="github-update-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M5 14.5v4A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-4"/></svg></div><h2 class="github-update-title" id="githubUpdateTitle">نسخهٔ جدیدی از Wiki AI منتشر شده است!</h2><div class="github-update-versions"><span id="githubCurrentVersion">نسخهٔ فعلی</span><span>←</span><span class="new" id="githubLatestVersion">نسخهٔ جدید</span></div><p class="github-update-description">فایل نسخهٔ جدید را از GitHub دانلود کن؛ سپس در تنظیمات برنامه، بخش «به‌روزرسانی برنامه»، فایل HTML را انتخاب کن. به‌روزرسانی به‌صورت خودکار نصب نمی‌شود.</p><p class="github-update-notes" id="githubReleaseNotes" hidden></p><a class="github-update-primary" href="#" id="githubDownloadUpdate" rel="noopener" target="_blank">دانلود نسخهٔ جدید</a><a class="github-update-repo" href="https://github.com/Noyangolalizade/Wiki-AI" rel="noopener" target="_blank">مشاهدهٔ مخزن GitHub</a><button class="github-update-secondary" id="githubUpdateLater" type="button">بعداً</button></section></div>
+<script>/* Wiki AI 1.47: application version is displayed in Settings. */
 window.__wikiBootPromise = new Promise((resolve) => {
   let settled=false;
   const finish=()=>{if(!settled){settled=true;window.clearTimeout(safetyTimer);resolve();}};
@@ -1315,12 +1315,12 @@ if(db.localBrainEnabled)setTimeout(()=>refreshLocalModelConnection(),250);else s
 </script>
 
 <script>
-/* Wiki AI 1.46 — checks the version embedded in the platform HTML file on GitHub. */
+/* Wiki AI 1.47 — checks the version embedded in the platform HTML file on GitHub. */
 (function(){
   'use strict';
-  const REPO='Noyangolizade/Wiki-AI';
+  const REPO='Noyangolalizade/Wiki-AI';
   const BRANCH='main';
-  const CURRENT_VERSION=document.querySelector('meta[name="wiki-ai-version"]')?.content || '1.46';
+  const CURRENT_VERSION=document.querySelector('meta[name="wiki-ai-version"]')?.content || '1.47';
   const PLATFORM=document.querySelector('meta[name="wiki-ai-platform"]')?.content || 'laptop';
   const FILE_NAME=PLATFORM==='phone'?'Wiki AI(phone).html':'Wiki AI(laptop).html';
   const encodedName=encodeURIComponent(FILE_NAME).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
