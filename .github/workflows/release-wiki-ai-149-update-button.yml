@@ -103,6 +103,13 @@ jobs:
               if s.count(old_description) != 1:
                   raise SystemExit(f"Settings description not found in {name}")
               s = s.replace(old_description, new_description, 1)
+              update_button_css = """
+              .github-update-download-setting{display:inline-flex;align-items:center;justify-content:center;padding:9px 13px;border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));border-radius:11px;background:color-mix(in srgb,var(--accent) 10%,var(--surface));color:var(--text);font-size:12px;font-weight:650;text-decoration:none}
+              .github-update-download-setting[hidden]{display:none!important}
+              """
+              if s.count("</style>") != 1:
+                  raise SystemExit(f"Could not uniquely locate main style end in {name}")
+              s = s.replace("</style>", update_button_css + "</style>", 1)
               if s.count(old_modal_link) != 1:
                   raise SystemExit(f"Old update dialog link not found in {name}")
               s = s.replace(old_modal_link, new_modal_link, 1)
